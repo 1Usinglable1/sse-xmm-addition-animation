@@ -1,0 +1,12 @@
+[project]
+name = "sse-xmm-animation"
+version = "0.1.0"
+description = "Manim animation explaining packed addition in 128-bit XMM registers"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "manim>=0.19.0,<0.20",
+]
+
+[tool.uv]
+package = false
+

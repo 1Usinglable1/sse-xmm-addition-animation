@@ -1,0 +1,19 @@
+.venv/
+.uv-python/
+.uv-cache/
+media/
+work/
+assets/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# В репозитории оставляем только итоговый ролик для просмотра.
+outputs/*
+!outputs/sse-xmm-addition-animation.mp4
+
+# Вспомогательные скрипты, не относящиеся к финальной версии без звука.
+scripts/generate_sfx.py
+
